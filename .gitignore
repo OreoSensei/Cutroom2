@@ -6,8 +6,18 @@ TestExchange/
 WorkNotes/
 ReviewCheck/
 P2Lab/
+
+# CUTROOM_DATA can place these folders anywhere inside a working copy.
+# Source footage is stored as a file named "original" with no extension.
+projects/
+cache/
+studies/
+google/
+
 .env
 .env.*
+*.env
+*.env.*
 .venv/
 venv/
 __pycache__/
@@ -20,7 +30,7 @@ __pycache__/
 *.sqlite*
 *.db
 *.json
-!answer.schema.json
+!/answer.schema.json
 *.csv
 *.jsonl
 *.zip
@@ -36,7 +46,7 @@ __pycache__/
 *.srt
 *.vtt
 *.ass
-!captions.ass
+!/captions.ass
 *.png
 *.jpg
 *.jpeg
