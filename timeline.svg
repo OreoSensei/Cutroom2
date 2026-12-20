@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="296" viewBox="0 0 1080 296" role="img" aria-labelledby="title desc">
+  <title id="title">Two source passages share one four-second timeline</title>
+  <desc id="desc">At two seconds, the video changes from source A to source B at frame 60 and audio sample 96,000. The last source B caption ends before the four-second mark.</desc>
+  <defs>
+    <pattern id="scale" width="52" height="12" patternUnits="userSpaceOnUse" x="200" y="86">
+      <path stroke="#7a8580" d="M0 0v10M26 4v6"/>
+    </pattern>
+    <pattern id="wave" width="104" height="46" patternUnits="userSpaceOnUse" x="200" y="160">
+      <path stroke="#8addc1" stroke-width="3" stroke-linecap="round" d="M3 19v8M10 12v22M17 7v32M24 14v18M31 21v4M38 19v8M45 10v26M52 5v36M59 13v20M66 17v12M73 10v26M80 18v10M87 21v4M94 12v22M101 19v8"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="296" rx="18" fill="#19201f"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#fcfbf5" font-size="18">
+    <g font-weight="bold">
+      <path fill="#ff784c" d="M34 26h16l-6 21H28zm21 0h7l-6 21h-7z"/>
+      <text x="74" y="44" font-size="23">Cutroom 2</text>
+      <text x="1032" y="43" text-anchor="end" font-size="16" fill="#b9c5bf" letter-spacing="2">TIMELINE EXAMPLE  /  1×</text>
+    </g>
+    <g fill="#c5d0cb" font-family="Consolas,monospace" font-size="16" text-anchor="middle">
+      <text x="200" y="78">0 s</text><text x="408" y="78">1 s</text><text x="824" y="78">3 s</text><text x="1032" y="78">4 s</text>
+    </g>
+    <rect x="200" y="86" width="833" height="12" fill="url(#scale)"/>
+    <text x="34" y="134">Video · 30 fps</text>
+    <text x="34" y="190">Audio · 48 kHz</text>
+    <text x="34" y="244">Captions</text>
+    <rect x="200" y="104" width="412" height="46" rx="7" fill="#ffd3bf"/>
+    <rect x="620" y="104" width="412" height="46" rx="7" fill="#b7e7da"/>
+    <g fill="#18211f" font-weight="bold">
+      <text x="220" y="134">Source A · 12–14 s</text><text x="640" y="134">Source B · 5–7 s</text>
+    </g>
+    <rect x="200" y="160" width="832" height="46" rx="7" fill="#283c38"/>
+    <rect x="200" y="160" width="832" height="46" fill="url(#wave)"/>
+    <rect x="242" y="216" width="310" height="42" rx="7" fill="#424a48"/>
+    <rect x="657" y="216" width="290" height="42" rx="7" fill="#424a48"/>
+    <text x="262" y="244">What changed?</text><text x="677" y="244">Watch the landing.</text>
+    <path d="M616 82v185" stroke="#ff784c" stroke-width="3"/>
+    <path fill="#ff784c" d="M608 82h16l-8 11z"/>
+    <text x="616" y="75" text-anchor="middle" font-size="17" font-weight="bold" fill="#ff956b">2 s · frame 60 · sample 96,000</text>
+  </g>
+</svg>

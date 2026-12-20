@@ -1,0 +1,4 @@
+# Core visual analysis. Local transcription is optional.
+numpy>=2.2.3,<3
+opencv-python-headless>=4.11.0.86,<5
+scenedetect==0.6.7.1

@@ -1,0 +1,56 @@
+{
+ "type": "object",
+ "properties": {
+  "job": {
+   "type": "string"
+  },
+  "decision": {
+   "type": "string",
+   "enum": [
+    "pass",
+    "cut"
+   ]
+  },
+  "reason": {
+   "type": "string"
+  },
+  "title": {
+   "type": "string"
+  },
+  "opener": {
+   "type": "string"
+  },
+  "segments": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "source": {
+      "type": "string"
+     },
+     "start": {
+      "type": "number"
+     },
+     "end": {
+      "type": "number"
+     }
+    },
+    "required": [
+     "source",
+     "start",
+     "end"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "job",
+  "decision",
+  "reason",
+  "title",
+  "opener",
+  "segments"
+ ],
+ "additionalProperties": false
+}
